@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Mono Camera</string>
+    <string name="brand_title">Mono Camera</string>
+    <string name="brand_edition_badge">2027</string>
+    <string name="version_credit">v1.0.0.0 • by Mono Sayyed</string>
+    <string name="mode_night">Night</string>
+    <string name="mode_portrait">Portrait</string>
+    <string name="mode_photo">Photo</string>
+    <string name="mode_video">Video</string>
+    <string name="mode_pro">Pro</string>
+    <string name="permission_camera_title">Enable Camera Access</string>
+    <string name="permission_camera_body">Mono Camera needs access to your camera lens to frame and capture high-resolution photos and videos directly to your gallery.</string>
+    <string name="permission_camera_grant">Allow Camera</string>
+    <string name="permission_camera_settings">Open Settings</string>
+    <string name="cd_flash_toggle">Cycle flash mode</string>
+    <string name="cd_hdr_toggle">Toggle HDR</string>
+    <string name="cd_timer_toggle">Cycle self timer</string>
+    <string name="cd_grid_toggle">Cycle grid overlay</string>
+    <string name="cd_settings">Open camera settings</string>
+    <string name="cd_shutter_photo">Capture photo</string>
+    <string name="cd_shutter_record">Start video recording</string>
+    <string name="cd_shutter_stop">Stop video recording</string>
+    <string name="cd_flip_camera">Switch front or rear camera</string>
+    <string name="cd_last_capture">Open latest photo</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_share_media">Share media</string>
+    <string name="cd_delete_media">Delete media</string>
+    <string name="cd_open_with">Open in another app</string>
+    <string name="cd_pick_photo">Browse gallery</string>
+    <string name="settings_title">Camera Settings</string>
+    <string name="settings_subtitle">Optics, Format &amp; Feedback</string>
+    <string name="preview_title">Recent Capture</string>
+    <string name="preview_subtitle">Mono Photo not installed • In-app view</string>
+    <string name="preview_empty_title">No Captures Yet</string>
+    <string name="preview_empty_body">Snap a photo or video to review it here, or browse existing media from your gallery.</string>
+</resources>

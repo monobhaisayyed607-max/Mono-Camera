@@ -1,0 +1,8 @@
+{
+  "name": "Mono Camera",
+  "description": "Native dark frosted 3D Liquid Glass camera app with CameraX, Night/Portrait/Photo/Video/Pro modes, manual controls, MediaStore capture, and Mono Photo handoff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
